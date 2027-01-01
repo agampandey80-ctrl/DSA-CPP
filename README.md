@@ -7,6 +7,7 @@ Data Structures and Algorithms practice in C++ for coding interviews and placeme
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/agampandey80-ctrl/DSA-CPP/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0152-maximum-product-subarray](https://github.com/agampandey80-ctrl/DSA-CPP/tree/master/0152-maximum-product-subarray) |
 | [0229-majority-element-ii](https://github.com/agampandey80-ctrl/DSA-CPP/tree/master/0229-majority-element-ii) |
 ## Two Pointers
 |  |
@@ -28,4 +29,8 @@ Data Structures and Algorithms practice in C++ for coding interviews and placeme
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/agampandey80-ctrl/DSA-CPP/tree/master/0229-majority-element-ii) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0152-maximum-product-subarray](https://github.com/agampandey80-ctrl/DSA-CPP/tree/master/0152-maximum-product-subarray) |
 <!---LeetCode Topics End-->
