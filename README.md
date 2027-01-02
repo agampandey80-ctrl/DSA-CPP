@@ -7,12 +7,14 @@ Data Structures and Algorithms practice in C++ for coding interviews and placeme
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/agampandey80-ctrl/DSA-CPP/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/agampandey80-ctrl/DSA-CPP/tree/master/0075-sort-colors) |
 | [0152-maximum-product-subarray](https://github.com/agampandey80-ctrl/DSA-CPP/tree/master/0152-maximum-product-subarray) |
 | [0229-majority-element-ii](https://github.com/agampandey80-ctrl/DSA-CPP/tree/master/0229-majority-element-ii) |
 ## Two Pointers
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/agampandey80-ctrl/DSA-CPP/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/agampandey80-ctrl/DSA-CPP/tree/master/0075-sort-colors) |
 ## Hash Table
 |  |
 | ------- |
@@ -20,6 +22,7 @@ Data Structures and Algorithms practice in C++ for coding interviews and placeme
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/agampandey80-ctrl/DSA-CPP/tree/master/0075-sort-colors) |
 | [0229-majority-element-ii](https://github.com/agampandey80-ctrl/DSA-CPP/tree/master/0229-majority-element-ii) |
 ## Counting
 |  |
@@ -33,4 +36,12 @@ Data Structures and Algorithms practice in C++ for coding interviews and placeme
 |  |
 | ------- |
 | [0152-maximum-product-subarray](https://github.com/agampandey80-ctrl/DSA-CPP/tree/master/0152-maximum-product-subarray) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/agampandey80-ctrl/DSA-CPP/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/agampandey80-ctrl/DSA-CPP/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
